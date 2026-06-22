@@ -1,0 +1,5 @@
+Sistema operativo: Administra el hardware y provee el entorno donde corre el servidor.
+Node.js: Plataforma que permite ejecutar JavaScript en el servidor.
+Aplicación server.js: Código que define las rutas y respuestas de la API.
+Puerto: Punto de comunicación (ej. 3000) donde el servidor escucha solicitudes.
+Logs: Archivos o mensajes que registran la actividad y errores del servidor.

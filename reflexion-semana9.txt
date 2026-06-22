@@ -1,0 +1,8 @@
+Es fundamental que las plataformas tecnológicas comunitarias funcionen de manera estable y segura en un servidor porque de ello depende la confianza de los usuarios. 
+Un servidor estable garantiza que los servicios estén disponibles en todo momento y que la información pueda consultarse sin interrupciones. 
+La seguridad es clave para proteger datos sensibles y credenciales, evitando accesos no autorizados. 
+Además, los logs permiten monitorear la actividad y detectar problemas antes de que afecten a la comunidad. 
+La estabilidad también asegura que los procesos participativos se desarrollen sin fallas técnicas. 
+Cuando un servidor se administra correctamente, se fortalece la transparencia y la eficiencia de los proyectos. 
+Esto fomenta la participación ciudadana y la colaboración digital. 
+En conclusión, un servidor seguro y estable es la base para que las comunidades confíen en las plataformas y las usen de manera continua.
